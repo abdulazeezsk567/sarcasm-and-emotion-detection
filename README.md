@@ -80,18 +80,27 @@ Then start the Vite dev server:
 npm run dev
 ```
 
-Open the URL printed in the terminal (typically `http://localhost:5173`).
+Open the URL printed in the terminal (typically `http://localhost:8080`).
 
 ---
 
 ## 4. Running the full app locally
 
+You can start both the backend and frontend together with a single command from the repo root:
+
+```bash
+npm run dev:all
+```
+
+Or start them separately:
+
 1. **Start the backend** (in `backend/`):
 
    ```bash
-   cd backend
-   python main.py
+   npm run dev:backend
    ```
+
+   *(or inside `backend/`: `python main.py`)*
 
 2. **Start the frontend** (in project root):
 
@@ -99,7 +108,7 @@ Open the URL printed in the terminal (typically `http://localhost:5173`).
    npm run dev
    ```
 
-3. Open the frontend URL (e.g. `http://localhost:5173`) and start analyzing text.  
+3. Open the frontend URL (e.g. `http://localhost:8080`) and start analyzing text.  
    Make sure `VITE_API_URL` points to your backend (`http://localhost:8000` for local).
 
 ---
